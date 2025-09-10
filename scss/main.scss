@@ -1,0 +1,12 @@
+@use "base/variables";
+@use "base/mixins";
+@use "base/reset";
+
+@use "components/navbar";
+@use "components/footer";
+@use "components/form";
+@use "components/gallery";
+@use "components/modal";
+
+@use "layouts/hero";
+@use "layouts/contenido";

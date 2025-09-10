@@ -1,0 +1,9 @@
+@use "../base/variables" as *;
+
+footer p {
+    background: $color-primary;
+    color: $color-white;
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+}

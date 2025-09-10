@@ -1,0 +1,71 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: $padding-base 5%;
+    border-bottom: 1px solid $color-border;
+    position: relative;
+
+    .menu-toggle {
+        font-size: 26px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        display: none;
+        color: $color-primary;
+    }
+
+    .menu {
+        display: flex;
+        gap: 20px;
+        font-size: 14px;
+        align-items: center;
+        @include transition();
+
+        a {
+            text-decoration: none;
+            color: $color-primary;
+            font-weight: 300;
+            border-bottom: 2px solid gray;
+            @include transition();
+
+            &:hover,
+            &:focus {
+                color: $color-secondary;
+                border-bottom: 2px solid $color-primary;
+            }
+
+            &.activo {
+                font-weight: 600;
+                border-bottom: 2px solid $color-accent;
+            }
+        }
+    }
+
+    @include responsive(mobile) {
+        .menu-toggle {
+            display: block;
+        }
+
+        .menu {
+            flex-direction: column;
+            gap: 15px;
+            position: absolute;
+            top: 70px;
+            right: 5%;
+            background: $color-white;
+            border: 1px solid $color-border;
+            border-radius: 8px;
+            padding: 15px;
+            display: none;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+
+            &.menu-activo {
+                display: flex;
+            }
+        }
+    }
+}

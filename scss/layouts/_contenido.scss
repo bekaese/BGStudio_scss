@@ -1,0 +1,57 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.contenido {
+    margin-top: 50px;
+    padding: 0 10%;
+
+    h1 {
+        font-weight: 300;
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    h2 {
+        font-weight: 300;
+        font-size: 20px;
+        margin-bottom: 40px;
+    }
+
+    /* imagen del index */
+    .imagen {
+        /*  Para limitar el ancho máximo en pantallas grandes */
+        max-width: 1100px;
+        margin: 0 auto;
+
+        img {
+            display: block;
+            width: 100%;
+            max-width: 100%;
+            height: auto;
+            border-radius: 4px;
+            box-shadow: $shadow-medium;
+        }
+    }
+
+    @include responsive(tablet) {
+        padding: 0 5%;
+
+        h1 {
+            font-size: 24px;
+        }
+
+        h2 {
+            font-size: 18px;
+        }
+    }
+
+    @include responsive(mobile) {
+        h1 {
+            font-size: 22px;
+        }
+
+        h2 {
+            font-size: 16px;
+        }
+    }
+}

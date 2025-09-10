@@ -1,0 +1,70 @@
+@use "../base/variables" as *;
+@use "../base/mixins" as *;
+
+.modal-text {
+    h4 {
+        font-weight: 500;
+        margin-bottom: 10px;
+    }
+
+    p {
+        font-size: $font-size-small;
+        line-height: 1.4;
+    }
+}
+
+.modal {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 1000;
+
+    &.activo {
+        display: flex;
+    }
+
+    .modal-contenido {
+        background: $color-white;
+        border-radius: 10px;
+        padding: 16px;
+        max-width: 1000px;
+        width: min(100%, 1000px);
+        box-shadow: $shadow-medium;
+    }
+
+    .modal-body {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 16px;
+    }
+
+    .modal-img img {
+        width: 100%;
+        height: auto;
+        border-radius: 8px;
+    }
+
+    .modal-texto .extra {
+        color: $color-secondary;
+        font-weight: 300;
+    }
+
+    .modal-cerrar {
+        position: absolute;
+        top: 20px;
+        right: 20px;
+        font-size: 28px;
+        cursor: pointer;
+    }
+
+    @include responsive(tablet) {
+        .modal-body {
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+        }
+    }
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualización 3D  |  BG Studio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="navbar-logo"> <!--el logo siempre llevara al inicio (index)-->
+      <a href="../index.html">
+        <img src="../medios/logo.jpg" alt="logo con letras b y g">
+      </a>
+    </div>
+    <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+    <nav class="menu">
+      <a href="../page/plantasilustradas.html">PLANTAS ILUSTRADAS</a>
+      <a href="../page/visualizacion3d.html">VISUALIZACIÓN 3D</a>
+      <a href="../page/contacto.html">CONTACTO</a>
+    </nav>
+  </header>
+
+  <main class="contenido">
+    <h1>Visualización 3D</h1>
+    <section class="galeria">
+      <div class="galeria-grid container py-5">
+        <img src="../medios/Bricsa_Hacienda-El-Remanso_Living.jpg" alt="Living El Remanso - Espacio amplio y luminoso con diseño moderno" class="galeria-item" data-title="Living El Remanso" data-desc="Un espacio amplio y luminoso con diseño moderno." data-extra="Diseñado para brindar comodidad y elegancia.">
+        <img src="../medios/CVSUR_Proyecto-Vichuquen_Dormitorio-1.jpg" alt="Dormitorio Vichuquén - Acogedor con acabados de alta calidad" class="galeria-item" data-title="Dormitorio Vichuquén" data-desc="Un dormitorio acogedor con acabados de alta calidad." data-extra="Ideal para el descanso y la tranquilidad.">
+        <img src="../medios/CVSUR_Proyecto-Vichuquen_Living.jpg" alt="Living Vichuquén - Espacio social conectado a la terraza" class="galeria-item" data-title="Living Vichuquén" data-desc="Un espacio social con conexión a la terraza." data-extra="Perfecto para reuniones familiares.">
+        <img src="../medios/CVSUR_Proyecto-Vichuquen_Terraza.jpg" alt="Terraza con vista panorámica" class="galeria-item" data-title="Terraza con Vista" data-desc="Amplia terraza con vista panorámica." data-extra="Ideal para compartir momentos inolvidables.">
+        <img src="../medios/Fundamenta_Eco-Vicuna_Fachada.jpg" alt="Fachada Eco Vicuña - Diseño moderno y sustentable" class="galeria-item" data-title="Fachada Eco Vicuña" data-desc="Diseño arquitectónico moderno y sustentable." data-extra="Pensado en armonía con el entorno.">
+        <img src="../medios/Hacienda-el-Remanso-Bricsa-2.jpg" alt="Interior El Remanso - Espacios conectados y luminosos" class="galeria-item" data-title="Interior El Remanso" data-desc="Espacios conectados que maximizan la luz natural." data-extra="Comodidad y diseño en cada rincón.">
+        <img src="../medios/Merrick-Miami-2.jpg" alt="Proyecto Miami - Arquitectura contemporánea con estilo único" class="galeria-item" data-title="Proyecto Miami" data-desc="Arquitectura contemporánea con estilo único." data-extra="Exclusividad y lujo en cada detalle.">
+        <img src="../medios/PATIO.jpg" alt="Patio Moderno - Espacio exterior amplio y acogedor" class="galeria-item" data-title="Patio Moderno" data-desc="Espacio exterior amplio y acogedor." data-extra="Un ambiente perfecto para relajarse.">
+        <img src="../medios/Tamango-Aysen.jpg" alt="Casa en Aysén - Hogar en entorno natural privilegiado" class="galeria-item" data-title="Casa en Aysén" data-desc="Un hogar en un entorno natural privilegiado." data-extra="Diseñado para vivir en conexión con la naturaleza.">
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+   <div class="modal" id="imageModal" aria-hidden="true">
+    <div class="modal-contenido">
+      <span class="modal-cerrar" id="modalClose">&times;</span>
+      <div class="modal-body">
+        <div class="modal-img"><img id="modalImage" src="" alt=""></div> <!-- Imagen -->
+        <div class="modal-texto">  <!-- Texto -->
+          <h4 id="modalTitle"></h4>
+          <p id="modalDesc"></p>
+          <p id="modalExtra" class="extra"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>2025 Bastián Gómez Studio. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="../assets/js/main.js"></script>
+
+</body>
+</html>

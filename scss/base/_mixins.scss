@@ -1,0 +1,17 @@
+@mixin responsive($breakpoint) {
+    @if $breakpoint ==mobile {
+        @media (max-width: 600px) {
+            @content;
+        }
+    }
+
+    @else if $breakpoint ==tablet {
+        @media (max-width: 992px) {
+            @content;
+        }
+    }
+}
+
+@mixin transition($props: all, $time: 0.3s, $ease: ease) {
+    transition: $props $time $ease;
+}

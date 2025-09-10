@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plantas ilustradas | BG Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../assets/css/estilos.css">
+</head>
+
+<body>
+    <!--el logo siempre llevara al inicio (index)-->
+    <header class="navbar">
+        <div class="navbar-logo">
+            <a href="../index.html">
+                <img src="../medios/logo.jpg" alt="logo con letras b y g">
+            </a>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+        <nav class="menu">
+            <a href="../page/plantasilustradas.html">PLANTAS ILUSTRADAS</a>
+            <a href="../page/visualizacion3d.html">VISUALIZACIÓN 3D</a>
+            <a href="../page/contacto.html">CONTACTO</a>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h1>Plantas Ilustradas</h1>
+        <section class="galeria">
+            <div class="galeria-grid container py-5">
+                <img src="../medios/Buzeta-scaled.jpg" alt="Departamento tipo A5 - Orientación surponiente"
+                    class="galeria-item" data-title="Departamento tipo A5" data-desc="Orientación surponiente."
+                    data-extra="31.8 m²">
+                <img src="../medios/Ilumina-01-scaled.jpg"
+                    alt="Casa tipo 1 al 7 Opción 1 - 4 dormitorios, 4 baños + sala estar" class="galeria-item"
+                    data-title="Casa tipo 1 al 7 / Opción 1" data-desc="4 dormitorios, 4 baños + sala estar."
+                    data-extra="225 m²">
+                <img src="../medios/Ilumina-02-scaled.jpg"
+                    alt="Casa tipo 1 al 7 Opción 2 - 5 dormitorios, 5 baños + sala estar" class="galeria-item"
+                    data-title="Casa tipo 1 al 7 / Opción 2" data-desc="5 dormitorios, 5 baños + sala estar."
+                    data-extra="225 m²">
+                <img src="../medios/Ilumina-03-scaled.jpg"
+                    alt="Casa tipo 1 al 7 Opción 3 - 5 dormitorios, 5 baños + sala estar" class="galeria-item"
+                    data-title="Casa tipo 1 al 7 / Opción 3" data-desc="5 dormitorios, 5 baños + sala estar."
+                    data-extra="225 m²">
+                <img src="../medios/Ilumina-Luminus.jpg" alt="Edificio Luminus - Planera del piso 1"
+                    class="galeria-item" data-title="Edificio Luminus" data-desc="Planera del piso 1."
+                    data-extra="Amplios espacios.">
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL -->
+    <div class="modal" id="imageModal" aria-hidden="true">
+        <div class="modal-contenido">
+            <span class="modal-cerrar" id="modalClose">&times;</span>
+            <div class="modal-body">
+                <div class="modal-img"><img id="modalImage" src="" alt=""></div>
+                <div class="modal-texto">
+                    <h4 id="modalTitle"></h4>
+                    <p id="modalDesc"></p>
+                    <p id="modalExtra" class="extra"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>2025 Bastián Gómez Studio. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
